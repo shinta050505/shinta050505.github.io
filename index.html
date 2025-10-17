@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMA Harapan Bangsa - Sekolah Unggul Berkarakter</title>
+    <!-- Muat Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Konfigurasi Font dan Warna -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb; /* Warna latar belakang lembut */
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#1e40af', /* Biru tua untuk aksen utama */
+                        'secondary-green': '#059669', /* Hijau untuk tombol/CTA */
+                        'bg-light': '#f7f9fb',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="text-gray-800">
+
+    <!-- HEADER DAN NAVIGASI -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo Sekolah -->
+                <a href="#" class="flex-shrink-0 flex items-center">
+                    <svg class="h-8 w-8 text-primary-blue mr-2" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L1 7v10l11 5 11-5V7L12 2zm0 14l-6-3V8l6 3 6-3v5l-6 3z"/></svg>
+                    <span class="text-xl font-extrabold text-primary-blue tracking-tight">SMA Harapan Bangsa</span>
+                </a>
+
+                <!-- Navigasi Desktop -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#beranda" class="text-gray-600 hover:text-primary-blue font-medium transition duration-150">Beranda</a>
+                    <a href="#profil" class="text-gray-600 hover:text-primary-blue font-medium transition duration-150">Profil</a>
+                    <a href="#akademik" class="text-gray-600 hover:text-primary-blue font-medium transition duration-150">Akademik</a>
+                    <a href="#berita" class="text-gray-600 hover:text-primary-blue font-medium transition duration-150">Berita</a>
+                    <a href="#kontak" class="text-gray-600 hover:text-primary-blue font-medium transition duration-150">Kontak</a>
+                </nav>
+
+                <!-- Tombol Menu Mobile -->
+                <button id="mobile-menu-button" class="md:hidden p-2 rounded-lg text-gray-500 hover:text-primary-blue focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary-blue">
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Mobile (Tersembunyi secara default) -->
+        <div id="mobile-menu" class="hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#beranda" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-primary-blue">Beranda</a>
+                <a href="#profil" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-primary-blue">Profil</a>
+                <a href="#akademik" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-primary-blue">Akademik</a>
+                <a href="#berita" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-primary-blue">Berita</a>
+                <a href="#kontak" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-primary-blue">Kontak</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- HERO SECTION (Beranda) -->
+        <section id="beranda" class="relative bg-primary-blue overflow-hidden py-20 md:py-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="lg:w-1/2">
+                    <span class="text-secondary-green font-semibold text-lg uppercase mb-3 block">Selamat Datang di Sekolah Kami</span>
+                    <h1 class="text-5xl md:text-6xl font-extrabold text-white leading-tight mb-6">
+                        Mencetak Generasi Unggul dan Berakhlak Mulia
+                    </h1>
+                    <p class="text-xl text-blue-200 mb-8">
+                        Bergabunglah bersama kami untuk pengalaman belajar yang inspiratif, fasilitas modern, dan lingkungan yang mendukung kreativitas.
+                    </p>
+                    <a href="#akademik" class="inline-block px-8 py-3 bg-secondary-green text-white font-bold text-lg rounded-full shadow-xl hover:bg-green-700 transition duration-300 transform hover:scale-105">
+                        Lihat Program Akademik
+                    </a>
+                </div>
+            </div>
+            <!-- Elemen dekoratif/latar belakang -->
+            <div class="hidden lg:block absolute inset-y-0 right-0 w-1/2">
+                <div class="h-full w-full bg-cover bg-center opacity-30" style="background-image: url('https://placehold.co/1200x800/2544ad/ffffff?text=Gedung+Sekolah');">
+                </div>
+            </div>
+        </section>
+
+        <!-- SAMBUTAN KEPALA SEKOLAH (Profil) -->
+        <section id="profil" class="py-16 md:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold text-center text-primary-blue mb-12">Sambutan Kepala Sekolah</h2>
+                
+                <div class="flex flex-col md:flex-row items-center gap-10">
+                    <div class="md:w-1/3 flex justify-center">
+                        <div class="w-64 h-64 rounded-xl shadow-2xl overflow-hidden">
+                            <img src="https://placehold.co/600x600/ccc/333?text=Kepala+Sekolah" alt="Foto Kepala Sekolah" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="md:w-2/3 text-lg space-y-6">
+                        <p class="font-semibold text-xl text-primary-blue">
+                            Prof. Dr. (H.C.) Budi Santoso
+                        </p>
+                        <p class="text-gray-600">
+                            Assalamualaikum Warahmatullahi Wabarakatuh. Saya menyambut hangat kedatangan Anda di laman resmi SMA Harapan Bangsa. Di tengah pesatnya perkembangan teknologi dan informasi, kami berkomitmen untuk tidak hanya fokus pada kecerdasan akademis, namun juga penguatan karakter, soft skill, dan pemahaman nilai-nilai kebangsaan.
+                        </p>
+                        <p class="text-gray-600">
+                            Visi kami adalah menjadikan setiap siswa lulusan yang siap bersaing di tingkat global dengan pondasi moral yang kuat. Kami percaya, dengan kolaborasi antara sekolah, orang tua, dan siswa, kita dapat menciptakan lingkungan belajar yang inspiratif dan transformatif. Mari wujudkan masa depan cerah bersama!
+                        </p>
+                        <p class="text-secondary-green font-bold">
+                            Salam Hormat, Kepala Sekolah.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROGRAM AKADEMIK (Akademik) -->
+        <section id="akademik" class="py-16 md:py-24 bg-bg-light">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold text-center text-primary-blue mb-4">Jurusan dan Program Unggulan</h2>
+                <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Kami menawarkan program studi yang relevan dengan perkembangan zaman dan didukung oleh fasilitas serta tenaga pengajar terbaik.</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Kartu Jurusan 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-primary-blue">
+                        <div class="text-4xl text-primary-blue mb-4">🔬</div>
+                        <h3 class="text-2xl font-bold mb-3">MIPA (Matematika dan Ilmu Pengetahuan Alam)</h3>
+                        <p class="text-gray-600">Fokus pada penalaran logis, eksperimen ilmiah, dan penguasaan konsep fisika, kimia, serta biologi.</p>
+                    </div>
+                    <!-- Kartu Jurusan 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-secondary-green">
+                        <div class="text-4xl text-secondary-green mb-4">📚</div>
+                        <h3 class="text-2xl font-bold mb-3">IPS (Ilmu Pengetahuan Sosial)</h3>
+                        <p class="text-gray-600">Mempelajari dinamika masyarakat, ekonomi, sejarah, dan geografi untuk membentuk pemikir yang kritis.</p>
+                    </div>
+                    <!-- Kartu Jurusan 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-indigo-500">
+                        <div class="text-4xl text-indigo-500 mb-4">💻</div>
+                        <h3 class="text-2xl font-bold mb-3">Program Unggulan TIK & Desain</h3>
+                        <p class="text-gray-600">Pelatihan intensif di bidang coding, desain grafis, dan pengembangan web sebagai bekal masa depan.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BERITA TERBARU (Berita) -->
+        <section id="berita" class="py-16 md:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold text-center text-primary-blue mb-4">Berita & Kegiatan Terbaru</h2>
+                <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Informasi terkini mengenai prestasi siswa, acara sekolah, dan pengumuman penting.</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Kartu Berita 1 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden border">
+                        <img src="https://placehold.co/800x450/eee/333?text=Lomba+Sains" alt="Lomba Sains" class="h-48 w-full object-cover">
+                        <div class="p-5">
+                            <span class="text-xs font-semibold text-secondary-green uppercase tracking-wider">PRESTASI</span>
+                            <h4 class="text-xl font-bold text-gray-800 mt-2 mb-3 hover:text-primary-blue transition duration-150">Siswa Kami Meraih Medali Emas Olimpiade Sains Nasional</h4>
+                            <p class="text-gray-600 text-sm">Tim Sains SMA Harapan Bangsa kembali menorehkan prestasi gemilang di OSN tingkat provinsi.</p>
+                            <a href="#" class="mt-4 text-primary-blue font-medium inline-block text-sm">Baca Selengkapnya &rarr;</a>
+                        </div>
+                    </div>
+                    <!-- Kartu Berita 2 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden border">
+                        <img src="https://placehold.co/800x450/ddd/444?text=Bakti+Sosial" alt="Bakti Sosial" class="h-48 w-full object-cover">
+                        <div class="p-5">
+                            <span class="text-xs font-semibold text-primary-blue uppercase tracking-wider">KEGIATAN</span>
+                            <h4 class="text-xl font-bold text-gray-800 mt-2 mb-3 hover:text-primary-blue transition duration-150">Aksi Bakti Sosial Tahunan: Sekolah Peduli Lingkungan</h4>
+                            <p class="text-gray-600 text-sm">Kegiatan rutin yang melibatkan seluruh siswa dalam membersihkan lingkungan sekitar sekolah.</p>
+                            <a href="#" class="mt-4 text-primary-blue font-medium inline-block text-sm">Baca Selengkapnya &rarr;</a>
+                        </div>
+                    </div>
+                    <!-- Kartu Berita 3 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden border">
+                        <img src="https://placehold.co/800x450/ccc/555?text=Penerimaan+Siswa+Baru" alt="Penerimaan Siswa Baru" class="h-48 w-full object-cover">
+                        <div class="p-5">
+                            <span class="text-xs font-semibold text-red-500 uppercase tracking-wider">PENGUMUMAN</span>
+                            <h4 class="text-xl font-bold text-gray-800 mt-2 mb-3 hover:text-primary-blue transition duration-150">Pendaftaran Siswa Baru Angkatan 2025/2026 Telah Dibuka</h4>
+                            <p class="text-gray-600 text-sm">Informasi lengkap mengenai persyaratan dan jadwal pendaftaran dapat dilihat di laman PSB.</p>
+                            <a href="#" class="mt-4 text-primary-blue font-medium inline-block text-sm">Baca Selengkapnya &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER (Kontak) -->
+    <footer id="kontak" class="bg-primary-blue text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 border-b border-blue-700 pb-8 mb-8">
+                <!-- Kolom 1: Logo & Deskripsi -->
+                <div>
+                    <div class="flex items-center mb-3">
+                        <svg class="h-6 w-6 text-white mr-2" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L1 7v10l11 5 11-5V7L12 2z"/></svg>
+                        <span class="text-xl font-extrabold tracking-tight">Harapan Bangsa</span>
+                    </div>
+                    <p class="text-sm text-blue-200">Sekolah unggul yang berkomitmen mencetak pemimpin masa depan berkarakter mulia dan berdaya saing global.</p>
+                </div>
+                
+                <!-- Kolom 2: Tautan Cepat -->
+                <div>
+                    <h5 class="text-lg font-bold mb-4">Tautan Cepat</h5>
+                    <ul class="space-y-2 text-sm text-blue-200">
+                        <li><a href="#profil" class="hover:text-white transition duration-150">Visi & Misi</a></li>
+                        <li><a href="#akademik" class="hover:text-white transition duration-150">Kurikulum</a></li>
+                        <li><a href="#" class="hover:text-white transition duration-150">Fasilitas</a></li>
+                        <li><a href="#" class="hover:text-white transition duration-150">Pendaftaran Siswa Baru</a></li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 3: Kontak -->
+                <div>
+                    <h5 class="text-lg font-bold mb-4">Hubungi Kami</h5>
+                    <ul class="space-y-2 text-sm text-blue-200">
+                        <li><strong class="text-white">Alamat:</strong> Jl. Pendidikan No. 10, Jakarta Pusat</li>
+                        <li><strong class="text-white">Telepon:</strong> (021) 123-4567</li>
+                        <li><strong class="text-white">Email:</strong> info@smabisa.sch.id</li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 4: Media Sosial -->
+                <div>
+                    <h5 class="text-lg font-bold mb-4">Ikuti Kami</h5>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-8 h-8 flex items-center justify-center bg-white text-primary-blue rounded-full hover:bg-secondary-green hover:text-white transition duration-150">
+                            <!-- Icon Placeholder (Misalnya: Facebook) -->
+                            F
+                        </a>
+                        <a href="#" class="w-8 h-8 flex items-center justify-center bg-white text-primary-blue rounded-full hover:bg-secondary-green hover:text-white transition duration-150">
+                            <!-- Icon Placeholder (Misalnya: Instagram) -->
+                            I
+                        </a>
+                        <a href="#" class="w-8 h-8 flex items-center justify-center bg-white text-primary-blue rounded-full hover:bg-secondary-green hover:text-white transition duration-150">
+                            <!-- Icon Placeholder (Misalnya: Twitter) -->
+                            T
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center text-sm text-blue-300 pt-4">
+                &copy; 2025 SMA Harapan Bangsa. Hak Cipta Dilindungi. Dibuat dengan Tailwind CSS.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT UNTUK TOGGLE MENU MOBILE -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const button = document.getElementById('mobile-menu-button');
+            const menu = document.getElementById('mobile-menu');
+
+            button.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+            
+            // Tutup menu saat link di klik di mobile
+            const mobileLinks = menu.querySelectorAll('a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.add('hidden');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
